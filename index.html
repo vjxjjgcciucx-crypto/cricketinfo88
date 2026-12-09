@@ -1,0 +1,482 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071b18">
+
+<title>Cricketinfo88 | Cricket Updates</title>
+
+<meta name="description" content="Welcome to Cricketinfo88. Get cricket updates, match information and cricket-related insights. Connect with us on WhatsApp.">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #071b18;
+    color: #ffffff;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.page {
+    width: 100%;
+    min-height: 100vh;
+    padding: 25px 18px 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 650px;
+    margin: auto;
+}
+
+/* HEADER */
+
+.header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 27px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+}
+
+.brand-icon {
+    width: 47px;
+    height: 47px;
+    border-radius: 15px;
+    background: linear-gradient(135deg,#00e6a0,#00a879);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #05241b;
+    font-size: 17px;
+    font-weight: 900;
+    box-shadow: 0 0 20px rgba(0,230,160,.25);
+}
+
+.brand-name {
+    font-size: 23px;
+    font-weight: 900;
+    letter-spacing: .5px;
+}
+
+.brand-name span {
+    color: #00e6a0;
+}
+
+/* HERO */
+
+.hero {
+    text-align: center;
+    padding: 34px 20px 28px;
+    border: 1px solid rgba(0,230,160,.22);
+    border-radius: 25px;
+    background: linear-gradient(145deg,#12372f,#0b2923);
+    box-shadow: 0 15px 45px rgba(0,0,0,.22);
+}
+
+.logo {
+    width: 112px;
+    height: 112px;
+    margin: 0 auto 21px;
+    border-radius: 50%;
+    background: linear-gradient(145deg,#00f0aa,#00a879);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 5px solid rgba(255,255,255,.15);
+    box-shadow: 0 0 30px rgba(0,230,160,.24);
+    color: #06251c;
+    font-size: 30px;
+    font-weight: 900;
+    letter-spacing: -2px;
+}
+
+.hero h1 {
+    font-size: clamp(29px,7vw,43px);
+    font-weight: 900;
+    margin-bottom: 13px;
+    letter-spacing: -.8px;
+}
+
+.hero h1 span {
+    color: #00e6a0;
+}
+
+.hero p {
+    color: #c0d8d0;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 470px;
+    margin: auto;
+}
+
+.tagline {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 11px 22px;
+    background: rgba(0,230,160,.10);
+    border: 1px solid rgba(0,230,160,.23);
+    color: #00e6a0;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+/* FEATURES */
+
+.features {
+    margin-top: 25px;
+    padding: 22px 19px;
+    border-radius: 20px;
+    background: #102e26;
+    border: 1px solid rgba(255,255,255,.08);
+}
+
+.features h2 {
+    font-size: 21px;
+    margin-bottom: 19px;
+    text-align: center;
+}
+
+.feature {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 17px;
+}
+
+.feature:last-child {
+    margin-bottom: 0;
+}
+
+.feature-icon {
+    min-width: 43px;
+    height: 43px;
+    border-radius: 13px;
+    background: rgba(0,230,160,.12);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 21px;
+}
+
+.feature-text h3 {
+    font-size: 15px;
+    margin-bottom: 4px;
+}
+
+.feature-text p {
+    color: #a9c4b9;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* WHATSAPP SECTION */
+
+.connect {
+    margin-top: 24px;
+    text-align: center;
+    padding: 25px 18px;
+    border-radius: 22px;
+    background: linear-gradient(145deg,#0d352b,#102b24);
+    border: 1px solid rgba(0,230,160,.25);
+}
+
+.connect h2 {
+    font-size: 23px;
+    margin-bottom: 9px;
+}
+
+.connect p {
+    color: #b9d0c6;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 21px;
+}
+
+/* ANIMATED WHATSAPP BUTTON */
+
+.whatsapp-btn {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 11px;
+    width: 100%;
+    min-height: 62px;
+    padding: 17px 12px;
+    border-radius: 15px;
+    text-decoration: none;
+    color: #05251b;
+    font-size: 18px;
+    font-weight: 900;
+    letter-spacing: .4px;
+    background: linear-gradient(110deg,#00f0a5,#00c982,#00efa2);
+    background-size: 200% auto;
+    box-shadow: 0 0 15px rgba(0,230,160,.35);
+    animation: glow 1.7s infinite, gradient 3s linear infinite;
+    transition: transform .2s ease;
+}
+
+.whatsapp-btn:hover {
+    transform: scale(1.025);
+}
+
+.whatsapp-btn:active {
+    transform: scale(.97);
+}
+
+.whatsapp-btn svg {
+    width: 27px;
+    height: 27px;
+    fill: #05251b;
+    flex-shrink: 0;
+}
+
+@keyframes glow {
+    0%,100% {
+        box-shadow: 0 0 12px rgba(0,230,160,.35),
+                    0 0 25px rgba(0,230,160,.12);
+    }
+    50% {
+        box-shadow: 0 0 22px rgba(0,230,160,.75),
+                    0 0 42px rgba(0,230,160,.30);
+    }
+}
+
+@keyframes gradient {
+    0% { background-position: 0% center; }
+    100% { background-position: 200% center; }
+}
+
+.secure-note {
+    margin-top: 15px;
+    color: #8eaea1;
+    font-size: 12px;
+}
+
+/* DISCLAIMER */
+
+.disclaimer {
+    margin-top: 27px;
+    padding: 19px 17px;
+    border-radius: 15px;
+    background: #152721;
+    border: 1px solid rgba(255,255,255,.09);
+    text-align: center;
+}
+
+.disclaimer h3 {
+    color: #ffbd58;
+    font-size: 14px;
+    margin-bottom: 10px;
+    letter-spacing: .5px;
+}
+
+.disclaimer p {
+    color: #a9bcb4;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* FOOTER */
+
+.footer {
+    text-align: center;
+    padding: 23px 5px 5px;
+    color: #829b90;
+    font-size: 12px;
+}
+
+.footer span {
+    color: #00e6a0;
+}
+
+/* DESKTOP */
+
+@media (min-width: 768px) {
+    .page {
+        padding: 45px 25px;
+    }
+
+    .hero {
+        padding: 42px 35px 35px;
+    }
+
+    .features {
+        padding: 27px;
+    }
+
+    .connect {
+        padding: 30px;
+    }
+
+    .whatsapp-btn {
+        max-width: 430px;
+        margin: auto;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 360px) {
+    .brand-name {
+        font-size: 20px;
+    }
+
+    .hero {
+        padding: 27px 14px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .whatsapp-btn {
+        font-size: 16px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<main class="page">
+<div class="container">
+
+    <!-- BRAND -->
+    <header class="header">
+        <div class="brand">
+            <div class="brand-icon">CI88</div>
+            <div class="brand-name">
+                CRICKET<span>INFO88</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <div class="logo">CI88</div>
+
+        <h1>CRICKET<span>INFO88</span></h1>
+
+        <p>
+            Welcome to Cricketinfo88! Your destination for
+            cricket-related information, match updates and
+            exciting cricket content.
+        </p>
+
+        <div class="tagline">
+            YOUR CRICKET INFORMATION HUB
+        </div>
+
+    </section>
+
+    <!-- FEATURES -->
+    <section class="features">
+
+        <h2>Why Choose Cricketinfo88?</h2>
+
+        <div class="feature">
+            <div class="feature-icon">🏏</div>
+            <div class="feature-text">
+                <h3>Cricket Updates</h3>
+                <p>Stay connected with cricket-related updates.</p>
+            </div>
+        </div>
+
+        <div class="feature">
+            <div class="feature-icon">🏆</div>
+            <div class="feature-text">
+                <h3>Match Information</h3>
+                <p>Explore exciting cricket match information.</p>
+            </div>
+        </div>
+
+        <div class="feature">
+            <div class="feature-icon">📱</div>
+            <div class="feature-text">
+                <h3>Easy Connection</h3>
+                <p>Connect with us directly through WhatsApp.</p>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- WHATSAPP BUTTON -->
+    <section class="connect">
+
+        <h2>Connect With Us!</h2>
+
+        <p>
+            Join us on WhatsApp and stay connected
+            with Cricketinfo88.
+        </p>
+
+        <a
+            href="https://dub.sh/badshah"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="whatsapp-btn"
+            aria-label="Connect with Cricketinfo88 on WhatsApp"
+        >
+
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+                <path d="M16.02 3C8.85 3 3.02 8.78 3.02 15.9c0 2.27.6 4.49 1.74 6.44L3 29l6.87-1.79a13.1 13.1 0 0 0 6.15 1.53h.01c7.17 0 13-5.78 13-12.9 0-3.46-1.36-6.71-3.82-9.16A12.96 12.96 0 0 0 16.02 3zm0 23.55c-1.93 0-3.82-.52-5.47-1.51l-.39-.23-4.08 1.06 1.09-3.96-.25-.41a10.66 10.66 0 0 1-1.65-5.6c0-5.91 4.85-10.72 10.76-10.72 2.86 0 5.55 1.11 7.58 3.14a10.64 10.64 0 0 1 3.15 7.58c0 5.91-4.84 10.65-10.74 10.65zm5.9-8.01c-.32-.16-1.91-.94-2.21-1.05-.3-.11-.52-.16-.73.16-.22.32-.84 1.05-1.03 1.27-.19.21-.38.24-.7.08-.32-.16-1.37-.5-2.61-1.58-.97-.85-1.62-1.9-1.81-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.38.48-.57.16-.19.21-.32.32-.54.11-.21.05-.4-.03-.56-.08-.16-.73-1.75-1-2.4-.26-.63-.53-.54-.73-.55h-.62c-.22 0-.57.08-.87.4-.3.32-1.14 1.11-1.14 2.7 0 1.59 1.17 3.13 1.33 3.34.16.22 2.3 3.51 5.58 4.92.78.34 1.39.54 1.86.69.78.25 1.49.21 2.05.13.63-.1 1.91-.78 2.18-1.54.27-.75.27-1.4.19-1.53-.08-.14-.3-.22-.62-.38z"/>
+            </svg>
+
+            JOIN US ON WHATSAPP
+
+            <span aria-hidden="true">➜</span>
+
+        </a>
+
+        <div class="secure-note">
+            ● Connect with Cricketinfo88
+        </div>
+
+    </section>
+
+    <!-- 18+ DISCLAIMER -->
+    <section class="disclaimer">
+
+        <h3>⚠️ DISCLAIMER : 18+</h3>
+
+        <p>
+            This content is strictly intended for adults aged
+            18 and above. If you are under 18, please do not
+            watch or access this content. Viewer discretion
+            is advised.
+        </p>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        © 2026 <span>Cricketinfo88</span>. All Rights Reserved.
+    </footer>
+
+</div>
+</main>
+
+</body>
+</html>
